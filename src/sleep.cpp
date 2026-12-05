@@ -95,7 +95,7 @@ void setCPUFast(bool on)
         LOG_DEBUG("Set CPU to 240MHz because WiFi is in use");
         setCpuFrequencyMhz(240);
 #endif
-        return;
+       // return;
 //#endif
     }
 
