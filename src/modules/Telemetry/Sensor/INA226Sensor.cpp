@@ -54,8 +54,8 @@ bool INA226Sensor::getEnvironmentMetrics(meshtastic_Telemetry *measurement)
     measurement->variant.environment_metrics.has_voltage = true;
     measurement->variant.environment_metrics.has_current = true;
 
-    measurement->variant.environment_metrics.voltage = ina226.getBusVoltage();
-    measurement->variant.environment_metrics.current = ina226.getCurrent_mA();
+    measurement->variant.environment_metrics.voltage = ina226.getBusVoltage() * 0.947;
+    measurement->variant.environment_metrics.current = ina226.getCurrent_mA() * 1.22;
 
     return true;
 }
@@ -65,8 +65,8 @@ bool INA226Sensor::getPowerMetrics(meshtastic_Telemetry *measurement)
     measurement->variant.power_metrics.has_ch1_voltage = true;
     measurement->variant.power_metrics.has_ch1_current = true;
 
-    measurement->variant.power_metrics.ch1_voltage = ina226.getBusVoltage();
-    measurement->variant.power_metrics.ch1_current = ina226.getCurrent_mA();
+    measurement->variant.power_metrics.ch1_voltage = ina226.getBusVoltage() * 0.947;
+    measurement->variant.power_metrics.ch1_current = ina226.getCurrent_mA() * 1.22;
 
     return true;
 }
@@ -78,7 +78,7 @@ uint16_t INA226Sensor::getBusVoltageMv()
 
 int16_t INA226Sensor::getCurrentMa()
 {
-    return lround(ina226.getCurrent_mA());
+    return lround((ina226.getCurrent_mA() * 1.22));
 }
 
 #endif
