@@ -275,7 +275,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define BME_ADDR_ALTERNATE 0x77
 #define MCP9808_ADDR 0x18
 #define INA_ADDR 0x40 // same as SHT2X
-#define INA_ADDR_ALTERNATE 0x41
+#define INA_ADDR_ALTERNATE 0x44
 #define INA_ADDR_WAVESHARE_UPS 0x43
 #define INA3221_ADDR 0x42
 #define MAX1704X_ADDR 0x36
@@ -289,7 +289,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define LPS22HB_ADDR 0x5C
 #define LPS22HB_ADDR_ALT 0x5D
 #define SFA30_ADDR 0x5D
-#define SHTXX_ADDR 0x44
+#define SHTXX_ADDR 0x41
 #define SHTXX_ADDR_ALT 0x45
 #define PMSA003I_ADDR 0x12
 #define QMA6100P_ADDR 0x12
@@ -298,7 +298,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define VEML7700_ADDR 0x10
 #define TSL25911_ADDR 0x29
 #define OPT3001_ADDR 0x45
-#define OPT3001_ADDR_ALT 0x44
+#define OPT3001_ADDR_ALT 0x41
 #define MLX90632_ADDR 0x3A
 #define DFROBOT_LARK_ADDR 0x42
 #define DFROBOT_RAIN_ADDR 0x1d
