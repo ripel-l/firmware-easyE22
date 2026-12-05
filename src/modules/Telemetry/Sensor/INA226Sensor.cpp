@@ -73,7 +73,7 @@ bool INA226Sensor::getPowerMetrics(meshtastic_Telemetry *measurement)
 
 uint16_t INA226Sensor::getBusVoltageMv()
 {
-    return lround(ina226.getBusVoltage() * 1000);
+    return lround(ina226.getBusVoltage() * 947);
 }
 
 int16_t INA226Sensor::getCurrentMa()
