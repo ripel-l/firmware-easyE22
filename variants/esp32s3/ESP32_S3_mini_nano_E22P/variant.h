@@ -141,7 +141,8 @@
 // FIXME: remove 0/1 option for HAS_SCREEN in src, change to being defined or not
 // FIXME: check if it actually causes a crash when not specifiying that a display isn't present
 //#define HAS_SCREEN 0 // Assume no screen present by default to prevent crash...
-#define USE_SH1107
+//#define USE_SH1107
+#define USE_SSD1306
 
 // GPS
 // FIXME: unsure what to define HAS_GPS as if GPS isn't always present
